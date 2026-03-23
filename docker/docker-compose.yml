@@ -1,0 +1,7 @@
+services:
+  karate-tests:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    volumes:
+      - ./reports:/app/reports
